@@ -1,0 +1,399 @@
+Test Accuracy: 0.9170
+============================================================
+
+Sentence 1:
+------------------------------------------------------------
+Word                 True Tag        Predicted Tag  
+------------------------------------------------------------
+What                 PRON            PRON            ✓
+if                   SCONJ           SCONJ           ✓
+Google               PROPN           PART            ✗
+Morphed              VERB            VERB            ✓
+Into                 ADP             ADJ             ✗
+
+Sentence 2:
+------------------------------------------------------------
+Word                 True Tag        Predicted Tag  
+------------------------------------------------------------
+What                 PRON            PRON            ✓
+if                   SCONJ           SCONJ           ✓
+Google               PROPN           PART            ✗
+expanded             VERB            VERB            ✓
+on                   ADP             ADP             ✓
+its                  PRON            PRON            ✓
+search               NOUN            NOUN            ✓
+-                    PUNCT           PUNCT           ✓
+engine               NOUN            NOUN            ✓
+(                    PUNCT           PUNCT           ✓
+and                  CCONJ           CCONJ           ✓
+now                  ADV             ADV             ✓
+e-mail               NOUN            VERB            ✗
+)                    PUNCT           PUNCT           ✓
+wares                NOUN            VERB            ✗
+into                 ADP             ADP             ✓
+a                    DET             DET             ✓
+full                 ADV             ADJ             ✗
+-                    PUNCT           PUNCT           ✓
+fledged              ADJ             ADJ             ✓
+operating            NOUN            NOUN            ✓
+system               NOUN            NOUN            ✓
+
+Sentence 3:
+------------------------------------------------------------
+Word                 True Tag        Predicted Tag  
+------------------------------------------------------------
+[                    PUNCT           PUNCT           ✓
+via                  ADP             ADP             ✓
+Microsoft            PROPN           NOUN            ✗
+Watch                PROPN           VERB            ✗
+
+Sentence 4:
+------------------------------------------------------------
+Word                 True Tag        Predicted Tag  
+------------------------------------------------------------
+(                    PUNCT           PUNCT           ✓
+And                  CCONJ           CCONJ           ✓
+,                    PUNCT           PUNCT           ✓
+by                   ADP             ADP             ✓
+the                  DET             DET             ✓
+way                  NOUN            NOUN            ✓
+,                    PUNCT           PUNCT           ✓
+is                   AUX             AUX             ✓
+anybody              PRON            VERB            ✗
+else                 ADV             ADV             ✓
+just                 ADV             ADV             ✓
+a                    DET             DET             ✓
+little               ADJ             ADJ             ✓
+nostalgic            ADJ             ADJ             ✓
+for                  ADP             ADP             ✓
+the                  DET             DET             ✓
+days                 NOUN            NOUN            ✓
+when                 ADV             ADV             ✓
+that                 PRON            PRON            ✓
+was                  AUX             AUX             ✓
+a                    DET             DET             ✓
+good                 ADJ             ADJ             ✓
+thing                NOUN            NOUN            ✓
+?                    PUNCT           PUNCT           ✓
+)                    PUNCT           PUNCT           ✓
+
+Sentence 5:
+------------------------------------------------------------
+Word                 True Tag        Predicted Tag  
+------------------------------------------------------------
+This                 DET             DET             ✓
+BuzzMachine          PROPN           ADJ             ✗
+post                 NOUN            NOUN            ✓
+argues               VERB            VERB            ✓
+that                 SCONJ           SCONJ           ✓
+Google's             _               _               ✓
+Google               PROPN           NOUN            ✗
+'s                   PART            PART            ✓
+rush                 NOUN            NOUN            ✓
+toward               ADP             NOUN            ✗
+ubiquity             NOUN            ADV             ✗
+might                AUX             AUX             ✓
+backfire             VERB            VERB            ✓
+--                   PUNCT           PUNCT           ✓
+which                PRON            PRON            ✓
+we've                _               _               ✓
+we                   PRON            PRON            ✓
+'ve                  AUX             AUX             ✓
+all                  ADV             ADV             ✓
+heard                VERB            VERB            ✓
+before               ADV             ADV             ✓
+,                    PUNCT           PUNCT           ✓
+but                  CCONJ           CCONJ           ✓
+it's                 _               _               ✓
+it                   PRON            PRON            ✓
+'s                   AUX             AUX             ✓
+particularly         ADV             ADV             ✓
+well                 ADV             ADV             ✓
+-                    PUNCT           PUNCT           ✓
+put                  VERB            VERB            ✓
+in                   ADP             ADP             ✓
+this                 DET             DET             ✓
+
+Sentence 6:
+------------------------------------------------------------
+Word                 True Tag        Predicted Tag  
+------------------------------------------------------------
+Google               PROPN           PRON            ✗
+is                   AUX             AUX             ✓
+a                    DET             DET             ✓
+nice                 ADJ             ADJ             ✓
+search               NOUN            NOUN            ✓
+engine               NOUN            NOUN            ✓
+
+Sentence 7:
+------------------------------------------------------------
+Word                 True Tag        Predicted Tag  
+------------------------------------------------------------
+Does                 AUX             AUX             ✓
+anybody              PRON            PRON            ✓
+use                  VERB            VERB            ✓
+it                   PRON            PRON            ✓
+for                  ADP             ADP             ✓
+anything             PRON            PRON            ✓
+else                 ADV             ADV             ✓
+?                    PUNCT           PUNCT           ✓
+
+Sentence 8:
+------------------------------------------------------------
+Word                 True Tag        Predicted Tag  
+------------------------------------------------------------
+They                 PRON            PRON            ✓
+own                  VERB            ADJ             ✗
+blogger              PROPN           NOUN            ✗
+,                    PUNCT           PUNCT           ✓
+of                   ADP             ADP             ✓
+course               NOUN            NOUN            ✓
+
+Sentence 9:
+------------------------------------------------------------
+Word                 True Tag        Predicted Tag  
+------------------------------------------------------------
+Is                   AUX             AUX             ✓
+that                 PRON            SCONJ           ✗
+a                    DET             DET             ✓
+money                NOUN            NOUN            ✓
+maker                NOUN            VERB            ✗
+?                    PUNCT           PUNCT           ✓
+
+Sentence 10:
+------------------------------------------------------------
+Word                 True Tag        Predicted Tag  
+------------------------------------------------------------
+I'm                  _               _               ✓
+I                    PRON            PRON            ✓
+'m                   AUX             AUX             ✓
+staying              VERB            VERB            ✓
+away                 ADV             ADV             ✓
+from                 ADP             ADP             ✓
+the                  DET             DET             ✓
+stock                NOUN            NOUN            ✓
+.                    PUNCT           PUNCT           ✓
+
+Sentence 11:
+------------------------------------------------------------
+Word                 True Tag        Predicted Tag  
+------------------------------------------------------------
+I                    PRON            PRON            ✓
+doubt                VERB            VERB            ✓
+the                  DET             DET             ✓
+very                 ADV             ADV             ✓
+few                  ADJ             ADJ             ✓
+who                  PRON            PRON            ✓
+actually             ADV             ADV             ✓
+read                 VERB            VERB            ✓
+my                   PRON            PRON            ✓
+blog                 NOUN            NOUN            ✓
+have                 AUX             AUX             ✓
+not                  PART            PART            ✓
+come                 VERB            VERB            ✓
+across               ADP             ADP             ✓
+this                 PRON            DET             ✗
+yet                  ADV             ADV             ✓
+,                    PUNCT           PUNCT           ✓
+but                  CCONJ           CCONJ           ✓
+I                    PRON            PRON            ✓
+figured              VERB            VERB            ✓
+I                    PRON            PRON            ✓
+would                AUX             AUX             ✓
+put                  VERB            VERB            ✓
+it                   PRON            PRON            ✓
+out                  ADV             ADV             ✓
+there                ADV             ADV             ✓
+anyways              ADV             INTJ            ✗
+.                    PUNCT           PUNCT           ✓
+
+Sentence 12:
+------------------------------------------------------------
+Word                 True Tag        Predicted Tag  
+------------------------------------------------------------
+John                 PROPN           ADV             ✗
+Donovan              PROPN           VERB            ✗
+from                 ADP             ADP             ✓
+Argghhh!             PROPN           NOUN            ✗
+has                  AUX             AUX             ✓
+put                  VERB            VERB            ✓
+out                  ADP             ADP             ✓
+a                    DET             DET             ✓
+excellent            ADJ             ADJ             ✓
+slide                NOUN            NOUN            ✓
+show                 NOUN            NOUN            ✓
+on                   SCONJ           SCONJ           ✓
+what                 PRON            PRON            ✓
+was                  AUX             AUX             ✓
+actually             ADV             ADV             ✓
+found                VERB            VERB            ✓
+and                  CCONJ           CCONJ           ✓
+fought               VERB            VERB            ✓
+
+Sentence 13:
+------------------------------------------------------------
+Word                 True Tag        Predicted Tag  
+------------------------------------------------------------
+Click                VERB            VERB            ✓
+here                 ADV             ADV             ✓
+To                   PART            PART            ✓
+view                 VERB            VERB            ✓
+it                   PRON            PRON            ✓
+.                    PUNCT           PUNCT           ✓
+
+Sentence 14:
+------------------------------------------------------------
+Word                 True Tag        Predicted Tag  
+------------------------------------------------------------
+He                   PRON            PRON            ✓
+makes                VERB            VERB            ✓
+some                 DET             DET             ✓
+good                 ADJ             ADJ             ✓
+observations         NOUN            NOUN            ✓
+on                   ADP             ADP             ✓
+a                    DET             DET             ✓
+few                  ADJ             ADJ             ✓
+of                   ADP             ADP             ✓
+the                  DET             DET             ✓
+pic's                NOUN            ADJ             ✗
+.                    PUNCT           PUNCT           ✓
+
+Sentence 15:
+------------------------------------------------------------
+Word                 True Tag        Predicted Tag  
+------------------------------------------------------------
+One                  NUM             NUM             ✓
+of                   ADP             ADP             ✓
+the                  DET             DET             ✓
+pictures             NOUN            NOUN            ✓
+shows                VERB            VERB            ✓
+a                    DET             DET             ✓
+flag                 NOUN            NOUN            ✓
+that                 PRON            PRON            ✓
+was                  AUX             AUX             ✓
+found                VERB            VERB            ✓
+in                   ADP             ADP             ✓
+Fallujah             PROPN           NOUN            ✗
+
+Sentence 16:
+------------------------------------------------------------
+Word                 True Tag        Predicted Tag  
+------------------------------------------------------------
+On                   ADP             ADP             ✓
+the                  DET             DET             ✓
+next                 ADJ             ADJ             ✓
+two                  NUM             NUM             ✓
+pictures             NOUN            NOUN            ✓
+he                   PRON            PRON            ✓
+took                 VERB            VERB            ✓
+screenshots          NOUN            ADV             ✗
+of                   ADP             ADP             ✓
+two                  NUM             NUM             ✓
+beheading            NOUN            ADJ             ✗
+video's              NOUN            NOUN            ✓
+.                    PUNCT           PUNCT           ✓
+
+Sentence 17:
+------------------------------------------------------------
+Word                 True Tag        Predicted Tag  
+------------------------------------------------------------
+Compare              VERB            VERB            ✓
+the                  DET             DET             ✓
+flags                NOUN            ADJ             ✗
+to                   ADP             ADP             ✓
+the                  DET             DET             ✓
+Fallujah             PROPN           NOUN            ✗
+one                  NOUN            NOUN            ✓
+
+Sentence 18:
+------------------------------------------------------------
+Word                 True Tag        Predicted Tag  
+------------------------------------------------------------
+You                  PRON            PRON            ✓
+have                 VERB            VERB            ✓
+to                   PART            PART            ✓
+see                  VERB            VERB            ✓
+these                DET             DET             ✓
+slides               NOUN            NOUN            ✓
+....                 PUNCT           PUNCT           ✓
+they                 PRON            PRON            ✓
+are                  AUX             AUX             ✓
+amazing              ADJ             ADJ             ✓
+.                    PUNCT           PUNCT           ✓
+
+Sentence 19:
+------------------------------------------------------------
+Word                 True Tag        Predicted Tag  
+------------------------------------------------------------
+This                 DET             DET             ✓
+Fallujah             PROPN           VERB            ✗
+operation            NOUN            VERB            ✗
+my                   AUX             PRON            ✗
+turn                 VERB            NOUN            ✗
+out                  ADP             ADV             ✗
+to                   PART            PART            ✓
+be                   AUX             AUX             ✓
+the                  DET             DET             ✓
+most                 ADV             ADV             ✓
+important            ADJ             ADJ             ✓
+operation            NOUN            NOUN            ✓
+done                 VERB            VERB            ✓
+by                   ADP             ADP             ✓
+the                  DET             DET             ✓
+US                   PROPN           ADJ             ✗
+Military             NOUN            NOUN            ✓
+since                ADP             SCONJ           ✗
+the                  DET             DET             ✓
+end                  NOUN            NOUN            ✓
+of                   ADP             ADP             ✓
+the                  DET             DET             ✓
+
+Sentence 20:
+------------------------------------------------------------
+Word                 True Tag        Predicted Tag  
+------------------------------------------------------------
+Let                  VERB            VERB            ✓
+me                   PRON            PRON            ✓
+join                 VERB            VERB            ✓
+the                  DET             DET             ✓
+chorus               NOUN            ADJ             ✗
+of                   ADP             ADP             ✓
+annoyance            NOUN            NOUN            ✓
+over                 ADP             ADP             ✓
+Google's             _               _               ✓
+Google               PROPN           NOUN            ✗
+'s                   PART            PART            ✓
+new                  ADJ             ADJ             ✓
+toolbar              NOUN            NOUN            ✓
+,                    PUNCT           PUNCT           ✓
+which                PRON            PRON            ✓
+,                    PUNCT           PUNCT           ✓
+as                   SCONJ           SCONJ           ✓
+noted                VERB            VERB            ✓
+in                   ADP             ADP             ✓
+the                  DET             DET             ✓
+linked               VERB            ADJ             ✗
+article              NOUN            NOUN            ✓
+,                    PUNCT           PUNCT           ✓
+commits              VERB            ADV             ✗
+just                 ADV             ADV             ✓
+about                ADV             ADV             ✓
+every                DET             DET             ✓
+sin                  NOUN            VERB            ✗
+an                   DET             DET             ✓
+online               ADJ             ADJ             ✓
+marketer             NOUN            NOUN            ✓
+could                AUX             AUX             ✓
+commit               VERB            VERB            ✓
+,                    PUNCT           PUNCT           ✓
+and                  CCONJ           CCONJ           ✓
+makes                VERB            VERB            ✓
+up                   ADP             ADP             ✓
+a                    DET             DET             ✓
+few                  ADJ             ADJ             ✓
+new                  ADJ             ADJ             ✓
+ones                 NOUN            NOUN            ✓
+besides              ADV             NOUN            ✗
+
+
+... and 2057 more sentences (showing first 20 only)

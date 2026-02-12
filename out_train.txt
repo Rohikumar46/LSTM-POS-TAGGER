@@ -1,0 +1,6 @@
+Training Accuracy: 0.9837
+============================================================
+Model trained for 5 epochs
+Final Loss: 0.1072
+Vocabulary size: 20203
+Number of POS tags: 18
